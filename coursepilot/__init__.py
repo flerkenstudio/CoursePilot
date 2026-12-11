@@ -1,0 +1,1 @@
+"""CoursePilot local course assistant."""
